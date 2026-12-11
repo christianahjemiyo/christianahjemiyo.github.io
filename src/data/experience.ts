@@ -2,6 +2,22 @@ import type { TimelineEntry } from "./types";
 
 export const experience: TimelineEntry[] = [
   {
+    title: "Graduate Research Assistant",
+    organization:
+      "Office of DATA, School of Medicine and Health Sciences, University of North Dakota",
+    period: "January 2026 to present",
+    description: [
+      "Graduate research appointment held while pursuing doctoral study in Artificial Intelligence."
+    ]
+  },
+  {
+    title: "Graduate Teaching Assistant",
+    organization:
+      "School of Electrical Engineering and Computer Science, University of North Dakota",
+    period: "August 2025 to present",
+    description: ["Graduate teaching appointment during doctoral study in Artificial Intelligence."]
+  },
+  {
     title: "Visiting Research Scholar and Data Analyst",
     organization: "Department of Biomedical Sciences, University of North Dakota",
     period: "September 2022 to August 2025",
@@ -24,6 +40,16 @@ export const experience: TimelineEntry[] = [
       "Conducted policy-oriented data analysis using Microsoft Excel.",
       "Supported evidence-informed legislative research and decision-making.",
       "Prepared statistical reports using economic and health-related data."
+    ]
+  },
+  {
+    title: "Data Scientist Intern",
+    organization: "Hatch Engineering Consulting",
+    location: "Johannesburg, South Africa",
+    period: "August 2018 to December 2018",
+    description: [
+      "Provided data-analytics support to engineering teams working in mining and process-plant contexts.",
+      "Analyzed and interpreted statistical data and results."
     ]
   },
   {
