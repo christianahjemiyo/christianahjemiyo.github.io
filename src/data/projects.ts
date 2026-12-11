@@ -2,6 +2,28 @@ import type { Project } from "./types";
 
 export const projects: Project[] = [
   {
+    title: "Evaluating AI-Generated Statistical Analyses",
+    category: "AI and Statistical Evaluation",
+    status: "Co-authored CSCI 548 course research project",
+    description:
+      "A controlled evaluation of whether a frontier language model can produce statistically sound analyses of complex health-survey data. Co-authored with Davis Payne, the project develops realistic analysis tasks, validated reference solutions, and a design-aware review framework for distinguishing executable or numerically plausible answers from methodologically defensible analyses.",
+    methods: [
+      "AI-output evaluation",
+      "Complex survey analysis",
+      "Reference-solution validation",
+      "Statistical error taxonomy",
+      "Experimental design",
+      "Sensitivity analysis",
+      "Reproducible research"
+    ],
+    technologies: ["R", "Python", "BRFSS", "Survey-weighted inference", "LLM evaluation"],
+    evidence:
+      "The project addresses a gap between evaluating whether AI-generated statistical code runs and evaluating whether its design choices, assumptions, and conclusions are scientifically sound. Its contribution is a structured framework for constructing realistic tasks, checking model-generated analyses against independently validated references, and documenting methodological failures that can be hidden by correct-looking outputs.",
+    featured: true,
+    privacyNote:
+      "Presented as an approved project overview only. Source code, model outputs, course materials, results, and manuscript files are not public."
+  },
+  {
     title: "Reinforcement Learning for Hospital Readmission Planning",
     category: "Healthcare Analytics",
     status: "Course capstone project",

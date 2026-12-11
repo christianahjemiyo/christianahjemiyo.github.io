@@ -51,7 +51,7 @@ export type Project = {
   description: string;
   methods: string[];
   technologies: string[];
-  repository: string;
+  repository?: string;
   demo?: string;
   evidence: string;
   featured?: boolean;

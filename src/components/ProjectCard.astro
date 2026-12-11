@@ -29,10 +29,14 @@ const { project } = Astro.props;
   </div>
   <p class="project-card__evidence">{project.evidence}</p>
   {project.privacyNote && <p class="project-card__privacy">{project.privacyNote}</p>}
-  <div class="button-row">
-    <a href={project.repository} class="button button--secondary" target="_blank" rel="noreferrer">
-      Repository <span aria-hidden="true">↗</span>
-    </a>
+  {(project.repository || project.demo) && <div class="button-row">
+    {
+      project.repository && (
+        <a href={project.repository} class="button button--secondary" target="_blank" rel="noreferrer">
+          Repository <span aria-hidden="true">↗</span>
+        </a>
+      )
+    }
     {
       project.demo && (
         <a href={project.demo} class="button button--secondary" target="_blank" rel="noreferrer">
@@ -40,5 +44,5 @@ const { project } = Astro.props;
         </a>
       )
     }
-  </div>
+  </div>}
 </article>

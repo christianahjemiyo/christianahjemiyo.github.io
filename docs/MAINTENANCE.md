@@ -25,6 +25,8 @@ Use only approved public information. Do not add grades, awards, supervisors, co
 
 Add a project to `src/data/projects.ts` only when the repository is public and its README or documentation supports an accurate description.
 
+An approved project may be listed without a public repository when code or course materials are not cleared for release. In that case, make the repository field optional, describe only the approved overview, rationale, methods, and contribution, and state clearly that the underlying materials are not public.
+
 Do not copy datasets, private screenshots, unpublished results, restricted details, or private repository names into the site.
 
 If documentation is insufficient, leave the project out of the site and document the gap in `CONTENT_CHECKLIST.md`.
