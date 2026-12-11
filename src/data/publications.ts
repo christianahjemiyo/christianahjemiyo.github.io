@@ -3,6 +3,35 @@ import type { Publication } from "./types";
 export const publications: Publication[] = [
   {
     title:
+      "Clinical and Patient-Reported Outcomes of Premium Intraocular Lenses in Glaucoma Patients Undergoing Combined Cataract and Minimally Invasive Glaucoma Surgery",
+    authors: [
+      { name: "Jack Wolsky" },
+      { name: "Christianah Jemiyo", highlight: true },
+      { name: "Michael Greenwood" }
+    ],
+    year: "2026",
+    venue: "Clinical Ophthalmology",
+    category: "journal",
+    typeLabel: "Peer-reviewed journal article",
+    details: "Volume 20, article 628605; published 12 September 2026",
+    doi: "10.2147/OPTH.S628605",
+    links: [
+      {
+        label: "Publisher",
+        href: "https://www.dovepress.com/clinical-and-patient-reported-outcomes-of-premium-intraocular-lenses-i-peer-reviewed-fulltext-article-OPTH"
+      },
+      { label: "DOI", href: "https://doi.org/10.2147/OPTH.S628605" },
+      { label: "PubMed", href: "https://pubmed.ncbi.nlm.nih.gov/42751337/" },
+      { label: "PMC", href: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13580659/" }
+    ],
+    summary:
+      "Evaluates clinical outcomes, intraocular pressure control, spectacle dependence, visual symptoms, and patient satisfaction across premium intraocular lens types in glaucoma patients undergoing combined cataract and minimally invasive glaucoma surgery.",
+    featured: true,
+    verification:
+      "Verified through Dove Medical Press, PubMed, and PMC for title, author order, publication date, volume, article identifier, and DOI."
+  },
+  {
+    title:
       "Adverse childhood experiences and chronic health outcomes: evidence from 33 US states in the Behavioral Risk Factor Surveillance System, 2019-2023",
     authors: [
       { name: "Christianah Jemiyo", highlight: true },

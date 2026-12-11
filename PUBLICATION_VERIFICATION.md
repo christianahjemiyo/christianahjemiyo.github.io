@@ -2,6 +2,16 @@
 
 ## Included Records
 
+### Clinical and Patient-Reported Outcomes of Premium Intraocular Lenses in Glaucoma Patients Undergoing Combined Cataract and Minimally Invasive Glaucoma Surgery
+
+- Verification sources: Dove Medical Press, PubMed, PMC
+- Verified authors: Jack Wolsky; Christianah Jemiyo; Michael Greenwood
+- Publication type: Peer-reviewed journal article
+- Venue: Clinical Ophthalmology
+- Details: Volume 20, article 628605, published 12 September 2026
+- DOI: https://doi.org/10.2147/OPTH.S628605
+- Included: Yes
+
 ### Adverse childhood experiences and chronic health outcomes: evidence from 33 US states in the Behavioral Risk Factor Surveillance System, 2019-2023
 
 - Verification sources: Springer Nature/BMC, PubMed, PMC
